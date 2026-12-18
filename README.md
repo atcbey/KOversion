@@ -1,2 +1,2 @@
 # KOversion
-VERSİON
+BETA:A1
